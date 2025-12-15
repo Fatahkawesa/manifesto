@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hon. Mulongo Prisca Muganzi Rwakishaija | NRM Manifesto</title>
+
+  <style>
+    :root{
+      --primary:#f4b400; /* NRM Yellow - MAIN */
+      --secondary:#1e7f43; /* NRM Green */
+      --dark:#1b1b1b;
+      --light:#fffdf5;
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",Tahoma,sans-serif;}
+
+    body{background:var(--light);color:#333;line-height:1.6;}
+
+    header{
+      background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)), url('mbr.jpg');
+      background-size:cover;
+      background-position:center;
+      color:#fff;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    header h1{font-size:3rem;margin-bottom:10px;}
+    header h3{color:var(--primary);margin-bottom:15px;}
+    header p{max-width:750px;margin:auto;font-size:1.15rem;}
+
+    .btn{display:inline-block;margin-top:25px;padding:12px 28px;background:var(--primary);color:#000;font-weight:bold;border-radius:30px;text-decoration:none;transition:.3s;}
+    .btn:hover{transform:scale(1.05);}
+
+    nav{position:sticky;top:0;z-index:999;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.1);}
+    nav ul{display:flex;justify-content:center;flex-wrap:wrap;list-style:none;}
+    nav ul li a{padding:15px 20px;display:block;color:#333;text-decoration:none;font-weight:500;}
+    nav ul li a:hover{color:var(--secondary);}
+
+    section{padding:70px 20px;max-width:1100px;margin:auto;}
+    section h2{text-align:center;margin-bottom:40px;color:var(--primary);font-size:2.2rem;}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+
+    .card{background:#fff;padding:25px;border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,.08);transition:.3s;}
+    .card:hover{transform:translateY(-6px);}
+
+    /* Candidate */
+    .candidate{display:grid;grid-template-columns:300px 1fr;gap:30px;align-items:center;}
+    .candidate img{width:100%;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15);}  
+
+    /* Timeline */
+    .timeline{border-left:4px solid var(--primary);padding-left:25px;}
+    .timeline div{margin-bottom:25px;}
+
+    footer{background:var(--dark);color:#fff;text-align:center;padding:30px 20px;}
+
+    /* WhatsApp Button */
+    .whatsapp{
+      position:fixed;bottom:20px;right:20px;background:#25d366;color:#fff;
+      padding:14px 20px;border-radius:50px;text-decoration:none;font-weight:bold;
+      box-shadow:0 8px 20px rgba(0,0,0,.3);z-index:999;
+    }
+
+    @media(max-width:768px){
+      header h1{font-size:2.2rem;}
+      .candidate{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+
+<header id="home">
+  <div>
+    <h1>Hon. Mulongo Prisca Muganzi Rwakishaija</h1>
+    <h3>NRM Flag Bearer • Woman Councillor • Mbarara City</h3>
+    <p>
+      Leadership grounded in service, unity, and development. Together, let us build a stronger,
+      cleaner, and more inclusive Mbarara City.
+    </p>
+    <a href="#vision" class="btn">Read the Manifesto</a>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#candidate">Candidate</a></li>
+    <li><a href="#vision">Vision</a></li>
+    <li><a href="#pillars">Pillars</a></li>
+    <li><a href="#priorities">Priorities</a></li>
+    <li><a href="#runyankole">Runyankole</a></li>
+  </ul>
+</nav>
+
+<section id="candidate">
+  <h2>Meet the Candidate</h2>
+  <div class="candidate">
+    <img src="mulongo.jpg" alt="Hon. Mulongo Prisca Muganzi Rwakishaija">
+    <div>
+      <p>
+        Hon. Mulongo Prisca Muganzi Rwakishaija is a committed NRM leader with a strong passion
+        for community service, women empowerment, and sustainable urban development.
+      </p>
+      <p>
+        She believes in servant leadership, accountability, and working closely with the people
+        to deliver meaningful change in Mbarara City.
+      </p>
+      <p><strong>Party:</strong> National Resistance Movement (NRM)</p>
+      <p><strong>Slogan:</strong> <em>"Prosperity for All, Development with Unity"</em></p>
+    </div>
+  </div>
+</section>
+
+<section id="vision">
+  <h2>Our Vision</h2>
+  <p style="text-align:center;max-width:800px;margin:auto;">
+    To create a modern, inclusive, and prosperous Mbarara City where every woman, youth,
+    and family has an opportunity to succeed.
+  </p>
+</section>
+
+<section id="pillars">
+  <h2>Key Development Pillars</h2>
+  <div class="grid">
+    <div class="card"><h3>Women Empowerment</h3><p>Supporting women groups, SACCOs, and skills training.</p></div>
+    <div class="card"><h3>Youth Employment</h3><p>Promoting vocational skills, innovation, and job creation.</p></div>
+    <div class="card"><h3>Health & Sanitation</h3><p>Improved waste management and community health awareness.</p></div>
+    <div class="card"><h3>Education Support</h3><p>Advocating for better schools and support for vulnerable children.</p></div>
+  </div>
+</section>
+
+<section id="priorities">
+  <h2>Priority Areas</h2>
+  <div class="timeline">
+    <div><h3>✓ Good Governance</h3><p>Transparency and accountability in leadership.</p></div>
+    <div><h3>✓ Urban Development</h3><p>Better roads, drainage, and planned growth.</p></div>
+    <div><h3>✓ Social Protection</h3><p>Support for elderly, PWDs, and single mothers.</p></div>
+  </div>
+</section>
+
+<section id="runyankole">
+  <h2>Obutumwa omu Runyankole</h2>
+  <p style="text-align:center;max-width:850px;margin:auto;">
+    Nkaba ninyenda Mbarara City etu, nkaba ninsaba obuhwezi bwanyu ngu tuteereho
+    okukyendeeza obutandikirwa bw'abakyara, abavubuka, n'abantu bona.
+    Ninyeyama okukorera hamwe n'abatuura, n'obwesigwa n'obujunaanizibwa.
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 NRM Manifesto | Hon. Mulongo Prisca Muganzi Rwakishaija | Mbarara City</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/256778753453" target="_blank">💬 WhatsApp Campaign</a>
+
+<script>
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      document.querySelector(link.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+    });
+  });
+</script>
+
+</body>
+</html>
